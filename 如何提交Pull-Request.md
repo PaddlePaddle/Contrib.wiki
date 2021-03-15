@@ -40,18 +40,18 @@ upstream	https://github.com/PaddlePaddle/Contrib.git (push)
 
 ```shell
 $ git fetch upstream
-$ git checkout develop
-$ git rebase upstream/develop
+$ git checkout master
+$ git rebase upstream/master
 ```
 
 ## 4、为自己的研发工作建立本地分支
 
-目前Contrib的功能开发或Bug修复等提交都是在develop分支上来保持更新，但是为了保证我们develop分支的提交记录干净清晰，我们需要基于develop分支建立本地分支进行每一次开发任务的commit和提交PR（pull request）至主仓库，直到PR被Merge完成后，再对建立的任务分支进行删除。
+目前Contrib的功能开发或Bug修复等提交都是在master分支上来保持更新，但是为了保证我们master分支的提交记录干净清晰，我们需要基于master分支建立本地分支进行每一次开发任务的commit和提交PR（pull request）至主仓库，直到PR被Merge完成后，再对建立的任务分支进行删除。
 
-1）首先，我们切换到develop分支，基于develop分支进行本地分支创建
+1）首先，我们切换到master分支，基于master分支进行本地分支创建
 
 ```shell
-$ git checkout develop
+$ git checkout master
 ```
 
 2）创建本地任务分支，分支名字可以自己来定义
@@ -94,7 +94,7 @@ $ git push origin 分支名
 
 打开个人Contrib仓库页面[https://github.com/YOUR USERNAME/Contrib](https://github.com/YOUR USERNAME/Contrib)，点击绿色的`Compare & pull request`按钮来进入提交Pull Request的页面，通过页面上的引导可以查看本次PR的变动内容，编写PR的标题和描述（同样要描述清晰）。
 
-提交PR时注意分支选择，因为我们是基于develop分支做的开发，所以base fork对应的base分支选择develop，head fork对应的compare分支选择我们创建的任务分支名。
+提交PR时注意分支选择，因为我们是基于master分支做的开发，所以base fork对应的base分支选择master，head fork对应的compare分支选择我们创建的任务分支名。
 
 ## 9、签署CLA协议
 
@@ -127,7 +127,7 @@ $ git push origin :分支名
 最后，将本地的分支也一同删除，围绕本次开发任务的工作就结束了。
 
 ```shell
-$ git checkout develop
+$ git checkout master
 $ git branch -D 分支名
 ```
 
